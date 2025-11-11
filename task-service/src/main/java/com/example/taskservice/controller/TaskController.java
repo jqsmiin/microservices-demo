@@ -18,7 +18,7 @@ public class TaskController {
 
     @GetMapping
     public String health(){
-        return "Task Service is up and running.";
+        return "Task Service is up and running !";
     }
 
     @PostMapping
